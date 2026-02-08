@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu me chamo Antonio! 👋
 
-<!--
-**antoniofilho2007-ship-it/antoniofilho2007-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Sistemas para Internet** na **UESPI** (Piauí). 🎓
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
+- 🔭 Atualmente focado em dominar o fluxo de desenvolvimento com Git e GitHub.
+- 🌱 Estudando para aprimorar meu raciocínio lógico e produtividade nos estudos.
+- 🛠️ Apaixonado por hardware: proprietário da **Antonio Tech** (montagem e manutenção de PCs).
+- 📍 Localizado em José de Freitas, PI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologias e Interesses
+- **Estudando:** HTML, CSS e futuramente, JavaScript.
+- **Hardware:** Montagem de setups e consultoria técnica.
